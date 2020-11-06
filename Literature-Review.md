@@ -81,22 +81,27 @@ Artificial intelligence uses a variety of techniques that can simulate the drivi
 In this literature, history of racing games,overview of cross platform games, encountered problems in cross platform games, game engines, game mechanics used in racing games and their examples are examined with details. Cross platform games continue to develop with high revenues and they must be able to be played via different platforms such as PS4,  computer. One of problems of cross platform games is platforms that have their own user interfaces. Game engines are important for users to develop games and have many properties.There are some techniques of artificial intelligence used in racing games. Racing games may have many game mechanics. If a racing game has many gameplay then the game is popular likely.
 
 # REFERENCES
- 
-[1] Video Game Industry Statistics In 2020
-https://www.wepc.com/news/video-game-statistics/#:~:text=The%20Video%20Gaming%20Industry%20is,increase%20of%209.3%25%20from%202019.&text=APAC%20is%20expected%20to%20be,under%20that%20with%20%2436.9%20Billion.
 
-[2] List of video games that support cross-platform play
+[1] Video Game Industry Statistics In 2020  
+https://www.wepc.com/news/video-game-statistics/  
+
+[2] List of video games that support cross-platform play  
 https://en.wikipedia.org/wiki/List_of_video_games_that_support_cross-platform_play
 
-[3] Video Game Demographics – Who Plays Games in 2020 - Victor Yanev - July 25, 2020
+[3] Video Game Demographics – Who Plays Games in 2020 - Victor Yanev - July 25, 2020  
 https://techjury.net/blog/video-game-demographics/#gref
-[4] What is Cross Platform Development? - Scott D'Ambra
+
+[4] What is Cross Platform Development? - Scott D'Ambra  
 https://www.cleart.com/what-is-cross-platform-development.html
-[5] Game Engines:
+
+[5] Game Engines:  
 https://en.wikipedia.org/wiki/Game_engine
-[6] DeepMind partners with gaming company for AI research -  Nahila Bonfiglio- Oct 1, 2018 
+
+[6] DeepMind partners with gaming company for AI research -  Nahila Bonfiglio- Oct 1, 2018  
 https://www.dailydot.com/debug/unity-deempind-ai/
 
-[7] Game Mechanics in Racing Game: Research https://ukdiss.com/examples/research-on-game-mechanics-in-racing-games.php
-[8] Burnout (video game)
+[7] Game Mechanics in Racing Game: Research  
+https://ukdiss.com/examples/research-on-game-mechanics-in-racing-games.php
+
+[8] Burnout (video game)  
 https://en.wikipedia.org/wiki/Burnout_(video_game)
