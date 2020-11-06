@@ -71,7 +71,7 @@ Classic style speed racing isn't the number one factor in racing games. Some gam
 
 The product, which occurs not only in racing games but also in all games in general, is a combination of many factors and game mechanics. There is no formula for making the game with the highest sales numbers. But you have a chance to increase your chances of success by combining different types of gameplay.
 
-# 5.ARTIFICIAL INTTELLIGENGE IN RACING GAME
+# 5.ARTIFICIAL INTELLIGENCE IN RACING GAME
 	
 The aim of artificial intelligence in racing games is not to beat the player, but to give the player a challenging and realistic experience.
 Artificial intelligence uses a variety of techniques that can simulate the driving of cars to achieve this goal.Waypoint System, one of these techniques, is the simplest way to move the car on a certain road. These waypoints are stored in an ordered list and the car is moved between the positions of these waypoints. Another system is the trigger detection system. It supports detecting a specific game object when it is within the vicinity of another game object. And it can give commands such as turning or accelerating the car according to the detected objects.
