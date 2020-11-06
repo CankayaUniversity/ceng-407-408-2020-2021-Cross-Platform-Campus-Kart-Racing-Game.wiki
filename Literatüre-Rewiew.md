@@ -1,6 +1,18 @@
 # ABSTRACT
 
+Today, the video game industry has become one of the biggest sources of entertainment for people. The gaming industry has surpassed many industries and has generated $ 150 billion in revenue in 2020. This means a significant increase of 9.3% according to 2019 data.[1] Many game development companies want to keep their income level at the highest level by releasing their games with cross-platform and online features. Today, hundreds of games provide cross-platform support. [2] 56% of the players prefer to play games online. And they spend an average of 7 hours playing with others online – an hour more than playing in person.[3] In this review aims to inform multiplayer racing games,  artificial intelligence in games, game engines and cross platform games.
+
+**Keywords:**
+
+Computer and Mobile games,Car Racing Games,Cross Platform Games,Online Games,Multiplayer and Singleplayer Games,Game Engines,Artificial Intelligence,Networking
+
 # ÖZ
+
+Günümüzde video oyun sektörü insanlar için en büyük eğlence kaynaklarından biri haline geldi. Oyun endüstrisi birçok sektörü geride bıraktı ve 2020'de 150 milyar dolar gelir elde etti. Bu, 2019 verilerine göre % 9,3'lük önemli bir artış anlamına geliyor. [1] Pek çok oyun geliştirme şirketi, oyunlarını çapraz platform ve çevrimiçi özelliklerle yayınlayarak gelir düzeylerini en üst düzeyde tutmak istiyor. Bugün yüzlerce oyun çapraz platform desteği sağlıyor. [2] Oyuncuların% 56'sı çevrimiçi oyun oynamayı tercih ediyor. Ve başkalarıyla çevrimiçi oyun oynamak için ortalama 7 saat harcıyorlar - tek oyunculu oynamaktan bir saat daha fazla. [3] Bu inceleme, çok oyunculu yarış oyunlarını, oyunlarda yapay zekayı, oyun motorlarını ve çapraz platform oyunlarını bilgilendirmeyi amaçlamaktadır.
+
+**Anahtar Kelimeler:**
+
+Bilgisayar Ve Mobil Oyunlar,Yarış Oyunları,Çapraz Platform Oyunlar,Çevrimiçi Oyunlar, Çok Oyunculu ve Tek Oyunculu Oyunlar,Oyun Motorları,Yapay Zeka,Ağ İletişimi
 
 # 1.INTRODUCTION
 
@@ -11,6 +23,13 @@ The Turkish game market is developing slowly and opening up to the world. A few 
 This article explores the dynamics of racing games and important sub-issues that need to be developed to make a racing game. At the same time, the article highlights the reasons for choosing the right game engine and why cross platform games are preferred.
 
 # 2.CROSS PLATFORM DEVELOPMENT
+
+When you build a native app you have to construct a separate one for Android and a separate one for Windows(PC) for this project, each using a unique language. For example if you want to code a program for Apple/iOS; programming language must be Objective C or Swift. For Android you have to use Java etc. For Windows Phone you have to use C# or XAML. As a result for each platform you have to use different language and that might cause few problems in a one particular project. [4]
+1. One of these problems is financial consumption. For each platform buying, creating and keeping it sustainable will cause a lot of expenses.
+2. Another problem is programming native games requires at least 2-3 different programming languages.
+3. Third, and lastly, another big problem is the ability to consistently maintain stability and uniformity. Since each platform has its own user interface, standardized components and features, applications will not be uniform from platform to platform and will create differences in user experience depending on the device.
+ Most people have more than one device type, so their experience will be different when they switch to an Android device using your app on iOS.
+Gamers today have a wide variety of devices, from popular smartphones to high-end consoles. The best way to ensure your game reaches the widest possible audience is to create games that run on all major devices used.
 
 # 3.GAME ENGİNES
 
