@@ -31,7 +31,7 @@ When you build a native app you have to construct a separate one for Android and
  Most people have more than one device type, so their experience will be different when they switch to an Android device using your app on iOS.
 Gamers today have a wide variety of devices, from popular smartphones to high-end consoles. The best way to ensure your game reaches the widest possible audience is to create games that run on all major devices used.
 
-# 3.GAME ENGİNES
+# 3.GAME ENGINES
 
 Game engines are one of the most important tools for game developers.Developers use game engines to construct games for consoles, mobile devices, and personal computers. The core functionality typically provided by a game engine includes a rendering engine  for 2D or 3D graphics, a physics engine or collision detection, sound, scripting, animation, artificial intelligence, networking, streaming, memory management, threading, localization support, scene graph, and may include video support for cinematics. [5]
 
