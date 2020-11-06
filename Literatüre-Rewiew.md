@@ -14,10 +14,43 @@ This article explores the dynamics of racing games and important sub-issues that
 
 # 3.GAME ENGİNES
 
+Game engines are one of the most important tools for game developers.Developers use game engines to construct games for consoles, mobile devices, and personal computers. The core functionality typically provided by a game engine includes a rendering engine  for 2D or 3D graphics, a physics engine or collision detection, sound, scripting, animation, artificial intelligence, networking, streaming, memory management, threading, localization support, scene graph, and may include video support for cinematics. [5]
+
+**The Most Popular Video Game Engines**
+
+1. Unreal Engine
+2. Unity
+3. GameMaker
+4. Godot
+5. AppGameKit
+6. CryEngine
+7. Amazon Lumberyard
+8. RPG Maker
+9. LibGDX
+10. Urho3D
+
 ## 3.1 Why Unity Game Engine?
+
+A convenience provided by Unity to game producers is that a game developed with Unity can be compiled for different platforms (PC, Mac, Web, iOS, Android, Windows Phone, Playstation, Xbox etc.) without the need for any infrastructure changes. In this way, a game prepared for PC can be run on Mac with one click. In addition, Unity offers advanced shader software, physics engine, animation editor, occlusion culling features offered by other extremely expensive advanced game engines to application and game developers for free. In addition to all these advantages of Unity, games written in Unity can be played easily on low and medium level computers (minimum 1.6 Ghz processor, 500 MB RAM).Unity as of 2018; It has been used by developers to create about half of the new mobile games on the market and 60 percent of the augmented reality and virtual reality content. [6]
 
 # 4.GAME MECHANICS IN RACING GAME
 
+Important part of racing game is of course driving the car. But diverse games offer you a different type of racing gameplay experience.
+
+Need for speed: Underground (EA Games, 2003) incorporates a distinctive win condition. The player has got to end the race initially place solo so as to win the race, even there are over 2 players playing. This finish-first only mechanics deliberately augmented the challenge level within the game. Underground stress heavily on import competing scene and featured vehicles related to it. Cars may be custom to extend performance and visuals.[7]
+
+Split Second (Disney, 2010) introduced devastating environment, that, once launched by player it creates obstacles for different players. As a player performs stunts like drafting, drifting or exactitude driving, the ‘powerplay’ meter builds up which permits the player to trigger special events like making obstacles, facultative shortcuts or fixing the race track entirely.
+
+Playstation’s popular game Blur (Activision, 2010) incorporates world cars with arcade vogue handling and conveyance combat. It introduces a very new form of gameplay to this car racing genre. However, it's brewed with the ability ups mechanics that has been employed in several games.
+It additionally uses the ranking and perk system. The race starts while not a count-down timer that is presently popular; we are able to see such game mechanics in moment and wish for speed series.
+
+One of the most important factors in racing games is speed. The more we increase the game speed, the greater the excitement, interest and difficulty for the player. In most racing games, beginner players are not given very fast cars. However, as the player gains certain achievements or levels up, they can use new features and cars. This makes the game more rewarding and increases interest.
+
+Players generally prefer environments in which they can make their personal choices. The customization of the car is an important part of racing games. In addition, car models that have been transferred from real life to the game are another popular feature preferred by the players. In addition to these, the feature of ranking tables, comparison of scores and achievements brings more interest and competition.
+
+Classic style speed racing isn't the number one factor in racing games. Some games provide stunt moves, car crashes, explosions other than racing in the game. For example, Burnout (Criterion Games, 2001) has many options besides competition, such as these features. Apart from making racing games just about racing, it also increases the fun level of the game. [8]
+
+The product, which occurs not only in racing games but also in all games in general, is a combination of many factors and game mechanics. There is no formula for making the game with the highest sales numbers. But you have a chance to increase your chances of success by combining different types of gameplay.
 
 # 5.ARTIFICIAL INTTELLIGENGE IN RACING GAME
 	
