@@ -37,35 +37,29 @@ Gamers today have a wide variety of devices, from popular smartphones to high-en
 
 # 3.GAME ENGINES
 
-Game engines are one of the most important tools for game developers.Developers use game engines to construct games for consoles, mobile devices, and personal computers. The core functionality typically provided by a game engine includes a rendering engine  for 2D or 3D graphics, a physics engine or collision detection, sound, scripting, animation, artificial intelligence, networking, streaming, memory management, threading, localization support, scene graph, and may include video support for cinematics. [5]
+Game engines are one of the most important tools for game developers. Game engine is a type of software that includes various tools for game development on various platforms. These tools are 2D / 3D Renderer, Physics Engine, Scripting Support, Audio Engine, Artificial Intelligence etc. can be listed as.[5]
 
-**The Most Popular Video Game Engines**
+**The Most Popular Game Engines**
 
 1. Unreal Engine
 2. Unity
-3. GameMaker
-4. Godot
+3. Cocos2d-x
+4. CryEngine
 5. AppGameKit
-6. CryEngine
-7. Amazon Lumberyard
-8. RPG Maker
-9. LibGDX
-10. Urho3D
+6. Godot
 
 ## 3.1 Why Unity Game Engine?
 
-A convenience provided by Unity to game producers is that a game developed with Unity can be compiled for different platforms (PC, Mac, Web, iOS, Android, Windows Phone, Playstation, Xbox etc.) without the need for any infrastructure changes. In this way, a game prepared for PC can be run on Mac with one click. In addition, Unity offers advanced shader software, physics engine, animation editor, occlusion culling features offered by other extremely expensive advanced game engines to application and game developers for free. In addition to all these advantages of Unity, games written in Unity can be played easily on low and medium level computers (minimum 1.6 Ghz processor, 500 MB RAM).Unity as of 2018; It has been used by developers to create about half of the new mobile games on the market and 60 percent of the augmented reality and virtual reality content. [6]
+There are many reasons why Unity game engine is preferred. Although it is primarily designed for 3D games, it can be developed in 2D games. As it is widely used, there is access to a large number of free videos explaining how to use Unity software. This means you will not pay for the training. Another feature is the cross platform option. The game developed for one platform can be easily converted for other platforms. The main platforms that Unity supports are: Windows, MacOS, Linux, Android, IOS, Xbox One, Wii U, Play Station 4. In addition, the Unity game engine is more convenient than other game engines, consumes less resources. And Unity is free, despite all the possibilities it offers. Unity game engine is used by half of mobile game developers, while more than half of the VR games on the market are developed with Unity.[6]
+
 
 # 4.GAME MECHANICS IN RACING GAME
 
-Important part of racing game is of course driving the car. But diverse games offer you a different type of racing gameplay experience.
-
-Need for speed: Underground (EA Games, 2003) incorporates a distinctive win condition. The player has got to end the race initially place solo so as to win the race, even there are over 2 players playing. This finish-first only mechanics deliberately augmented the challenge level within the game. Underground stress heavily on import competing scene and featured vehicles related to it. Cars may be custom to extend performance and visuals.[7]
-
-Split Second (Disney, 2010) introduced devastating environment, that, once launched by player it creates obstacles for different players. As a player performs stunts like drafting, drifting or exactitude driving, the ‘powerplay’ meter builds up which permits the player to trigger special events like making obstacles, facultative shortcuts or fixing the race track entirely.
-
-Playstation’s popular game Blur (Activision, 2010) incorporates world cars with arcade vogue handling and conveyance combat. It introduces a very new form of gameplay to this car racing genre. However, it's brewed with the ability ups mechanics that has been employed in several games.
-It additionally uses the ranking and perk system. The race starts while not a count-down timer that is presently popular; we are able to see such game mechanics in moment and wish for speed series.
+Important part of racing game is of course driving the car. But diverse games proposes you a different type of racing gameplay experience.
+-NFS: Underground (EA Games, 2003) includes a special winning condition. A player must finish the race once from the start to win this game. This is the winning rule even if the multiplayer mode is chosen. This behavior has been developed to increase the difficulty level in the game to a higher level. NFS, as in the name of the game, was used to increase the stress, and different cars were selected from different countries to increase the competition factor. The vehicles in the game are available for modification by the player. [7]
+Split / Second (Disney, 2010), on the other hand, caused a frenzy when it launched after NFS, offering many more features. The player faced different modes outside of the race. For example, only drift mode or correct driving mode showed people that there are new areas where they can invest in car games outside of racing. All of these features are presented under the name of 'power play'.
+Blur (Activision, 2010) laid the foundations for a different genre that combines racing games and arcade games. The race is also completed by fighting other cars. In this race, you can bleed extra speed, use shortcuts, blow up other players' cars or blow up the wheels of those behind you.
+Unlike other racing games, cars that have won previous races can start the race more advantageously. All of these features have made Blur more popular on Playstation since its release.
 
 One of the most important factors in racing games is speed. The more we increase the game speed, the greater the excitement, interest and difficulty for the player. In most racing games, beginner players are not given very fast cars. However, as the player gains certain achievements or levels up, they can use new features and cars. This makes the game more rewarding and increases interest.
 
