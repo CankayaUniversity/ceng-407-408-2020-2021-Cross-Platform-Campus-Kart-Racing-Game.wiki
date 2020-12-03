@@ -105,6 +105,7 @@ CKRG is a cross-platform racing game developed with the Unity game engine. The g
 Devices must have and have at least 512MB of RAM.
 		
 ## 2.3 Product Functions
+There are many options available to the player in the product. These options are explained in detail with diagrams.
 
 	
 ## 2.4 User Characteristics
