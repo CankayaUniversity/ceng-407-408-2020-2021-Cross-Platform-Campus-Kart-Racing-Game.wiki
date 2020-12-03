@@ -14,21 +14,7 @@ CKRG is a cross-platform racing game with single player and multiplayer modes. T
 
 ## 1.3 Glossary
 
-Expression	Meaning
-CKRG	Campus Kart Racing Game
-SRS	Software Requirements Specifications
-SP	Single player mode is a game mode played by only one player.
-MP	Multiplayer mode is a game mode in which multiple players can play together at the same time.
-AI	Artificial Intelligence
-CPG	Cross Platform Games
-GE	Game Engine
-Use Case Diagram 	A type of diagram in UML that represents the user’s interaction with the system.  
-IEEE	 Institute of Electrical and Electronics Engineers
-SDD	Software Design Document
-NPC	Non Playable Characters
-OS	Operating System
-PC	Personal Computer
-RAM	Random Access Memory
+
 
 ## 1.4 Overview of Document
 
@@ -43,12 +29,27 @@ This part defines the general factors that affect the CKRG and its requirements.
 
 CKRG is a cross-platform racing game developed with the Unity game engine. The game consists of two modes. These are the single player mode that competes against artificial intelligence. The second mode is the multiplayer racing mode where you can compete with real players. The user uses kart type vehicles. And it can use customizations such as adding new parts and changing colors as desired.
 	
-## 2.2 Memory Constraints		
-## 2.3 Product Functions	
-## 2.4 User Characteristics	
-## 2.5 Constraints	
-## 2.6 Assumptions and Dependencies	
+## 2.2 Memory Constraints
+
+Devices must have and have at least 512MB of RAM.
+		
+## 2.3 Product Functions
+
+	
+## 2.4 User Characteristics
+
+The user who has knowledge about mobile or computer games should also know the English language.
+	
+## 2.5 Constraints
+
+In this project, requires minimum Android 4. 4+ for mobile devices, Windows 7 and higher for personal computers. Also, an internet connection is required for multiplayer mode.
+	
+## 2.6 Assumptions and Dependencies
+
+Server that can run on more than 1000 people or less than can be used in the project.More race environments can be added to the project.The game may be supported by other devices.These devices may be tablets,game consoles.
+	
 # 3. ARTIFICIAL INTELLIGENCE	
+
 ## 3.1 Introduction	
 ## 3.2 Non Playable Characters	
 ## 3.3 NPC Interaction with Players
