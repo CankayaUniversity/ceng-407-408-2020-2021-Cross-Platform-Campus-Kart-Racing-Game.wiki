@@ -324,15 +324,60 @@ The following sections give information about this project planning.
 
 ## 5.1 Team Structure
 
-The four members of the CKRG team are Buğra Doğan, Esra Şahin, Ozan Çetiner and Cem Altunbulduk.
+The four members of the CKRG team are Buğra Doğan, Esra Şahin, Ozan Çetiner and N. Cem Altunbulduk.
+<table>
+<tbody>
+<tr style="height: 23px;">
+<td style="height: 23px;"><strong>TASK</strong></td>
+<td style="height: 23px;"><strong>MEMBERS</strong></td>
+</tr>
+<tr style="height: 23px;">
+<td style="height: 23px;">3D Modelling</td>
+<td style="height: 23px;">Team</td>
+</tr>
+<tr style="height: 23px;">
+<td style="height: 23px;">Game Logic</td>
+<td style="height: 23px;">Buğra DOĞAN, Cem ALTUNBULDUK</td>
+</tr>
+<tr style="height: 23px;">
+<td style="height: 23px;">Game Music</td>
+<td style="height: 23px;">Esra ŞAHİN</td>
+</tr>
+<tr style="height: 23px;">
+<td style="height: 23px;">Development of Artificial Intelligence</td>
+<td style="height: 23px;">Buğra DOĞAN, Cem ALTUNBULDUK</td>
+</tr>
+<tr style="height: 23px;">
+<td style="height: 23px;">Game Animations</td>
+<td style="height: 23px;">Ozan &Ccedil;ETİNER</td>
+</tr>
+<tr style="height: 23px;">
+<td style="height: 23px;">Lighting</td>
+<td style="height: 23px;">Buğra DOĞAN, Esra ŞAHİN</td>
+</tr>
+<tr style="height: 23px;">
+<td style="height: 23px;">Sound Effect</td>
+<td style="height: 23px;">Team</td>
+</tr>
+<tr style="height: 23px;">
+<td style="height: 23px;">Menu Design</td>
+<td style="height: 23px;">Buğra DOĞAN, Ozan &Ccedil;ETİNER</td>
+</tr>
+</tbody>
+</table>
 
 ## 5.2 Estimation
-
+<p align="center">
+  <img  src="https://user-images.githubusercontent.com/72505613/101082301-4c96b100-35bc-11eb-816e-3fd76ddc6cd5.png">
+</p>
 
 ## 5.3 Process Model
 
 We chose to work with the agile method which is one of the project management methodologies for our CKRG game project. The necessary elements for our CKRG project (regular adaptation to changing conditions and even late changes in requirements are welcomed), the most convenient method is the agile method.
 
+<p align="center">
+  <img  src="https://user-images.githubusercontent.com/72505613/101082292-49032a00-35bc-11eb-8ba5-925038a08b50.png">
+</p>
 
 Agile method is the general name for the iterative software development method which anticipates continuous development and testing activities throughout the software life cycle. These iterative steps are plan, design, develop, test and release. 
 
