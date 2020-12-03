@@ -49,12 +49,30 @@ In this project, requires minimum Android 4. 4+ for mobile devices, Windows 7 an
 Server that can run on more than 1000 people or less than can be used in the project.More race environments can be added to the project.The game may be supported by other devices.These devices may be tablets,game consoles.
 	
 # 3. ARTIFICIAL INTELLIGENCE	
+## 3.1 Introduction
 
-## 3.1 Introduction	
-## 3.2 Non Playable Characters	
+In this part of the document, you will see how artificial intelligence and NPCs work and how they interact with each other. Artificial Intelligence is getting more and more talked about both academically and technologically. Game artificial intelligence continues to develop depending on all these other developments.
+Looking at today, many progress has been made in artificial intelligence. Health sector, voice assistants, e-commerce, autonomous vehicles and communication are among the areas of use. In our age, there is no place where artificial intelligence is hardly used. In digital games, the use of deep learning model artificial intelligence and rule-based artificial intelligence, which are among the artificial intelligence techniques, has become widespread.
+To understand how artificial intelligence will become more intertwined with games, it is necessary to look at the history of the artificial intelligence and the game industry. From the earliest days of the game industry, developers have been striving for artificial intelligence to act like a human and create a game world from scratch without the need for a real person. Because it is thought that an active learning artificial intelligence will create games of superhuman beauty. For example, in a war game, enemy soldiers who are constantly hit on the head see this situation and come wearing more robust helmets in the following sections. In another example, the game automatically increases the values of the players of the opponent team and offers you a more challenging game according to your playing well in the football match game. Another contribution of artificial intelligence to the game industry is in graphic design. It can analyze the pictures recorded on the computer and process them on the game and thus reveal more realistic games.
+To explain the artificial intelligence technology in games in a simpler form, all the events that occur outside of you while you are playing are made by this technology. For example; When playing games, a character passes by us or enemy soldiers see and shoot you in a war game.
+	
+## 3.2 Non Playable Characters
+
+NPCs will be active in single player mode and will be managed by artificial intelligence. In online mode, real-time users will compete instead of NPC. So no matter which mode you enter the game, you will be able to find a character that can compete.
+	
 ## 3.3 NPC Interaction with Players
+
+
 ## 3.4 Pathfinding
 ## 3.5 Improvements and Additional Details
+
+* A menu that will launch the game quickly. Two simple options: Single Mode and Multiplayer mode. After the mode is selected, the countdown for the race starts.
+* Sound effects for acceleration, braking, crash, race start countdown and finish.
+* One way to keep number of laps and show them during the race so that we know how many laps passed while the race was going on and when it ended.
+* A timer that shows how many minutes and seconds have passed since the race started.
+* Win / Loss screen and ranking chart after the race is over, based on what the player or computer has won.
+These features must be available in the final publishable version of the game.
+
 # 4. SPECIFICATION OF REQUIREMENTS
 ## 4.1 External Interface Requirements
 ### 4.1.1 User Interfaces
