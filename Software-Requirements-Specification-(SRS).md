@@ -1,17 +1,18 @@
-<div id="toc_container">
-<p class="toc_title">Table of Contents</p>
-<ul class="toc_list">
-PASTE OUTPUT 1 [<li>] HERE!
-</ul>
-</div>
+<h1 align="center">
+ Software Requirements Specifications<br>
+for<br>
+CAMPUS KART RACING GAME<br>
+(CKRG)
+
+</h1>
 
 # 1. INTRODUCTION
 
-The following subsections are an overview of the entire Software Requirements Specification (SRS) document.
+The document is a review of the Software Requirements Specification (SRS) document of the CAMPUS KART RACING GAME project.
 
 ## 1.1 Purpose
 
-This document provides the technical description of all software requirements of CAMPUS KART RACING GAME (CKRG).
+This document provides information about the technical details of the CAMPUS KART RACING GAME (CKRG) project.
 It also includes definitions of all functions that run on CKRG, specific requirements, limitations, user characteristics.
 
 ## 1.2 Scope of Project
@@ -152,9 +153,4 @@ In this software requirement specification document, all the required software r
 
 # 7. REFERENCES
 
- [1] IEEE Std 830-1998, IEEE Recommended Practice for Software Requirements
-Specifications.
-
-
-
-
+ [1] IEEE Std 830-1998, IEEE Recommended Practice for Software Requirements Specifications.
