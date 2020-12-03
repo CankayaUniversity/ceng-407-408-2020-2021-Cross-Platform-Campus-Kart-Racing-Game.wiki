@@ -58,16 +58,52 @@ Server that can run on more than 1000 people or less than can be used in the pro
 # 4. SPECIFICATION OF REQUIREMENTS
 ## 4.1 External Interface Requirements
 ### 4.1.1 User Interfaces
+
+The user interface will be worked on Windows and Android operating systems.
+
 ### 4.1.2 Hardware Interfaces
+
+Minimum system requirements that can run the game:
+1. Graphic processor supporting minimum OPENGL ES 2.0 or higher for mobile devices.
+2. Graphics processor that supports minimum DirectX 9.0 and higher for personal computers.
+
 ### 4.1.3 Software Interfaces
+
+Since this application is a cross platform application, it will need an Android version 4.4 or higher or  Windows 7 or higher version.
+
 ### 4.1.4 Communications Interfaces
+
+Wired or wireless internet connection is required for multiplayer game mode.
+
 ### 4.1.5 Performance Requirements
+
+At least 30 FPS is aimed for a smooth gaming experience. Also, for a competitive multiplayer mode, the internet ping values should be below 100.
+
 ## 4.2 Software System Attributes
 ### 4.2.1 Portability
+
+* The game has been developed for Windows and Android operating systems.
+* The game supports both 32 and 64 bit processor architecture.
+
 ### 4.2.2 Performance
+
+* The game frame rate must be 30 frames per second.
+* Instead of real time lighting system, baked lighting system should be used.
+* Objects outside the camera angle should not be rendered.
+* Level of detail of objects should be changed according to distance between object and the participant.
+
 ### 4.2.3 Usability
+
+When a player will open the game, he/she will see a simple interface. The game is easy-to-use.
+
 ### 4.2.4 Adaptability
+
+The game can be played on computers and smartphones only.
+
 ### 4.2.5 Safety Requirements
+
+Playing games for a long time (looking at the screen) can cause illness such as eye strain.
+
 # 5. PLANNING
 
 The following sections give information about this project planning.
