@@ -1,3 +1,47 @@
+<div id="toc_container">
+<p class="toc_title">Table of Contents</p>
+<ul class="toc_list">
+  <li><a href="# 1. INTRODUCTION">1. INTRODUCTION</a>
+  <ul>
+    <li><a href="## 1.1 Purpose">1.1 Purpose</a></li>
+    <li><a href="## 1.2 Scope of Project">1.2 Scope of Project</a></li>
+    <li><a href="## 1.3 Glossary">1.3 Glossary</a></li>
+    <li><a href="## 1.4 Overview of Document">1.4 Overview of Document</a></li>
+  </ul>
+</li>
+  <li><a href="# 2. OVERALL DESCRIPTION">2. OVERALL DESCRIPTION</a>
+  <ul>
+    <li><a href="## 2.1 Product Perspective">2.1 Product Perspective</a></li>
+    <li><a href="## 2.2 Memory Constraints">2.2 Memory Constraints</a></li>
+    <li><a href="## 2.3 Product Functions">2.3 Product Functions</a></li>
+    <li><a href="## 2.4 User Characteristics">2.4 User Characteristics</a></li>
+    <li><a href="## 2.5 Constraints">2.5 Constraints</a></li>
+    <li><a href="## 2.6 Assumptions and Dependencies">2.6 Assumptions and Dependencies</a></li>
+  </ul>
+</li>
+  <li><a href="# 3. ARTIFICIAL INTELLIGENCE">3. ARTIFICIAL INTELLIGENCE</a>
+  <ul>
+    <li><a href="## 3.1 Introduction">3.1 Introduction</a></li>
+    <li><a href="## 3.2 Non Playable Characters">3.2 Non Playable Characters</a></li>
+    <li><a href="## 3.3 NPC Interaction with Players">3.3 NPC Interaction with Players</a></li>
+    <li><a href="## 3.4 Pathfinding">3.4 Pathfinding</a></li>
+    <li><a href="## 3.5 Improvements and Additional Details">3.5 Improvements and Additional Details</a></li>
+  </ul>
+</li>
+  <li><a href="# 5. PLANNING">5. PLANNING</a>
+  <ul>
+    <li><a href="## 5.1 Team Structure">5.1 Team Structure</a></li>
+    <li><a href="## 5.2 Estimation">5.2 Estimation</a></li>
+    <li><a href="## 5.3 Process Model">5.3 Process Model</a></li>
+  </ul>
+</li>
+<li><a href="# 6. CONCLUSION">6. CONCLUSION</a></li>
+<li><a href="# 7. REFERENCES">7. REFERENCES</a></li>
+</ul>
+</div>
+
+
+
 <h1 align="center">
  Software Requirements Specifications<br>
 for<br>
