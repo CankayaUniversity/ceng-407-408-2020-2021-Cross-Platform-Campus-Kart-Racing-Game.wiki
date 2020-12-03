@@ -69,10 +69,32 @@ Server that can run on more than 1000 people or less than can be used in the pro
 ### 4.2.4 Adaptability
 ### 4.2.5 Safety Requirements
 # 5. PLANNING
+
+The following sections give information about this project planning.
+
 ## 5.1 Team Structure
+
+The four members of the CKRG team are Buğra Doğan, Esra Şahin, Ozan Çetiner and Cem Altunbulduk.
+
 ## 5.2 Estimation
+
+
 ## 5.3 Process Model
+
+We chose to work with the agile method which is one of the project management methodologies for our CKRG game project. The necessary elements for our CKRG project (regular adaptation to changing conditions and even late changes in requirements are welcomed), the most convenient method is the agile method.
+
+
+Agile method is the general name for the iterative software development method which anticipates continuous development and testing activities throughout the software life cycle. These iterative steps are plan, design, develop, test and release. 
+
 # 6. CONCLUSION
+
+In this software requirement specification document, all the required software requirement analysis, used systems and details of the project named CKRG are explained. Detailed functional and non-functional requirements, system, user, software and hardware interfaces, artificial intelligence are explained in detail. This SRS document will be a guide for the SDD document to be developed. 
+
 # 7. REFERENCES
+
+ [1] IEEE Std 830-1998, IEEE Recommended Practice for Software Requirements
+Specifications.
+
+
 
 
