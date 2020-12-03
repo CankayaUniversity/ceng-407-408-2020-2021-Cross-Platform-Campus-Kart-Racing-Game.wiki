@@ -20,6 +20,70 @@ It also includes definitions of all functions that run on CKRG, specific require
 CKRG is a cross-platform racing game with single player and multiplayer modes. The aim of the project is to provide a competitive racing experience among players. Players can join the game on mobile and computer. Also players can compete against artificial intelligence in single player mode or they can compete with other players in multiplayer mode if they wish.
 
 ## 1.3 Glossary
+<table style="width: 713px;">
+<tbody>
+<tr style="height: 23px;">
+<td style="width: 83px; height: 23px;"><strong>Expression</strong></td>
+<td style="width: 580px; height: 23px;"><strong>Meaning</strong></td>
+</tr>
+<tr style="height: 23px;">
+<td style="width: 83px; height: 23px;"><strong>CKRG</strong></td>
+<td style="width: 580px; height: 23px;">Campus Kart Racing Game</td>
+</tr>
+<tr style="height: 23px;">
+<td style="width: 83px; height: 23px;"><strong>SRS</strong></td>
+<td style="width: 580px; height: 23px;">Software Requirements Specifications</td>
+</tr>
+<tr style="height: 23px;">
+<td style="width: 83px; height: 23px;"><strong>SP</strong></td>
+<td style="width: 580px; height: 23px;">Single player mode is a game mode played by only one player.</td>
+</tr>
+<tr style="height: 23px;">
+<td style="width: 83px; height: 23px;"><strong>MP</strong></td>
+<td style="width: 580px; height: 23px;">Multiplayer mode is a game mode in which multiple players can play together at the same time.</td>
+</tr>
+<tr style="height: 23px;">
+<td style="width: 83px; height: 23px;"><strong>AI</strong></td>
+<td style="width: 580px; height: 23px;">Artificial Intelligence</td>
+</tr>
+<tr style="height: 23px;">
+<td style="width: 83px; height: 23px;"><strong>CPG</strong></td>
+<td style="width: 580px; height: 23px;">Cross Platform Games</td>
+</tr>
+<tr style="height: 23px;">
+<td style="width: 83px; height: 23px;"><strong>GE</strong></td>
+<td style="width: 580px; height: 23px;">Game Engine</td>
+</tr>
+<tr style="height: 23px;">
+<td style="width: 83px; height: 23px;"><strong>Use Case Diagram&nbsp;</strong></td>
+<td style="width: 580px; height: 23px;">A type of diagram in UML that represents the user&rsquo;s interaction with the system</td>
+</tr>
+<tr style="height: 23px;">
+<td style="width: 83px; height: 23px;"><strong>IEEE</strong></td>
+<td style="width: 580px; height: 23px;">Institute of Electrical and Electronics Engineers</td>
+</tr>
+<tr style="height: 23px;">
+<td style="width: 83px; height: 23px;"><strong>SDD</strong></td>
+<td style="width: 580px; height: 23px;">Software Design Document</td>
+</tr>
+<tr style="height: 23px;">
+<td style="width: 83px; height: 23px;"><strong>NPC</strong></td>
+<td style="width: 580px; height: 23px;">Non Playable Characters</td>
+</tr>
+<tr style="height: 23px;">
+<td style="width: 83px; height: 23px;"><strong>OS</strong></td>
+<td style="width: 580px; height: 23px;">Operating System</td>
+</tr>
+<tr style="height: 23px;">
+<td style="width: 83px; height: 23px;"><strong>PC</strong></td>
+<td style="width: 580px; height: 23px;">Personal Computer</td>
+</tr>
+<tr style="height: 23px;">
+<td style="width: 83px; height: 23px;"><strong>RAM</strong></td>
+<td style="width: 580px; height: 23px;">Random Access Memory</td>
+</tr>
+</tbody>
+</table>
 
 
 
