@@ -213,7 +213,10 @@ There are many options available to the player in the product. These options are
 
 **Exit:** The player can exit the game.
 
+<p align="center">
+  <img  src="https://user-images.githubusercontent.com/72505613/101080849-5ae3cd80-35ba-11eb-8e2d-41b3e9070a99.png"><br>CKRG Functions
 
+</p>
 	
 ## 2.4 User Characteristics
 
@@ -240,9 +243,23 @@ To explain the artificial intelligence technology in games in a simpler form, al
 NPCs will be active in single player mode and will be managed by artificial intelligence. In online mode, real-time users will compete instead of NPC. So no matter which mode you enter the game, you will be able to find a character that can compete.
 	
 ## 3.3 NPC Interaction with Players
+It is the name given to the characters that we have seen in online games, moving from time to time and standing still from time to time. "NPC" are "BOT" services that are used for item purchases and placed by game developers so that you can receive the rewards offered by the task and the game.
+In single player mode, the user will compete against these NPCs. With the help of AI, NPCs will detect when a car arrives near them and act accordingly. For example, when the user's tool NPC gets too close to the vehicle, the NPC may understand this and try to move away.
+
+<p align="center">
+  <img  src="https://user-images.githubusercontent.com/72505613/101081272-e8272200-35ba-11eb-9c66-8cd8e6ae11a1.png">
+</p>
 
 
 ## 3.4 Pathfinding
+The Pathfinding method is the method that you can move freely between two points. It gives you more options for determining the destination and feels freer.
+When the race starts, each NPC car will first calculate the path to a destination and then follow it. The first part of the algorithm is called 'pathfinding', the second part is called 'path tracking'. The scope of our changes was mostly limited to the latter and we avoided making changes (other than minor adjustments) to the pathfinding algorithm. This is because these methods are shared among all the different object classes in the game.
+
+<p align="center">
+  <img  src="https://user-images.githubusercontent.com/72505613/101081276-e8bfb880-35ba-11eb-8a08-fa04e8e30c0e.png">
+</p>
+
+
 ## 3.5 Improvements and Additional Details
 
 * A menu that will launch the game quickly. Two simple options: Single Mode and Multiplayer mode. After the mode is selected, the countdown for the race starts.
