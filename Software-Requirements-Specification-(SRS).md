@@ -181,7 +181,38 @@ There are many options available to the player in the product. These options are
   <img  src="https://user-images.githubusercontent.com/72505613/101079653-cf1d7180-35b8-11eb-8035-ba0f3e73773d.png">
 </p>
 
-**Multiplayer Mode:** It is the game mode in which the player will compete against artificial intelligence.
+**Multiplayer Mode:** It is the game mode in which the player can compete with other real players.
+
+<p align="center">
+  <img  src="https://user-images.githubusercontent.com/72505613/101079876-1c99de80-35b9-11eb-8b4e-d0f5eeac9445.png">
+</p>
+
+**Settings:** It is the menu where the user can make settings such as texture quality, loudness, resolution.
+
+<p align="center">
+  <img  src="https://user-images.githubusercontent.com/72505613/101080046-566ae500-35b9-11eb-92cb-bb14dc6bb7d5.png">
+</p>
+
+**Customization Menu:** It is the menu where the player can customize their vehicle. It can use customizations such as color change, add parts, etc.
+
+<p align="center">
+  <img  src="https://user-images.githubusercontent.com/72505613/101080043-54a12180-35b9-11eb-9aff-6f0c78b81c17.png">
+</p>
+
+**Change color:** Players can change the car color. 
+
+<p align="center">
+  <img  src="https://user-images.githubusercontent.com/72505613/101080048-57037b80-35b9-11eb-864c-c06d08767630.png">
+</p>
+
+**Enter Nick Name:** The player can set the nickname that will appear in the game.
+
+<p align="center">
+  <img  src="https://user-images.githubusercontent.com/72505613/101080047-566ae500-35b9-11eb-8ec3-e7482955a912.png">
+</p>
+
+**Exit:** The player can exit the game.
+
 
 	
 ## 2.4 User Characteristics
