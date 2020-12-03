@@ -28,6 +28,26 @@
     <li><a href="## 3.5 Improvements and Additional Details">3.5 Improvements and Additional Details</a></li>
   </ul>
 </li>
+  <li><a href="# 4. SPECIFICATION OF REQUIREMENTS">4. SPECIFICATION OF REQUIREMENTS</a>
+  <ul>
+    <li><a href="## 4.1 External Interface Requirements">4.1 External Interface Requirements</a></li>
+    <ul>
+        <li><a href="### 4.1.1 User Interfaces">4.1.1 User Interfaces</a></li>
+        <li><a href="### 4.1.2 Hardware Interfaces">4.1.2 Hardware Interfaces</a></li>
+        <li><a href="### 4.1.3 Software Interfaces">4.1.3 Software Interfaces</a></li>
+        <li><a href="### 4.1.4 Communications Interfaces">4.1.4 Communications Interfaces</a></li>
+        <li><a href="### 4.1.5 Performance Requirements">4.1.5 Performance Requirements</a></li>
+    </ul>
+    <li><a href="## 4.2 Software System Attributes">4.2 Software System Attributes</a></li>
+    <ul>
+        <li><a href="### 4.2.1 Portability">4.2.1 Portability</a></li>
+        <li><a href="### 4.2.2 Performance">4.2.2 Performance</a></li>
+        <li><a href="### 4.2.3 Usability">4.2.3 Usability</a></li>
+        <li><a href="### 4.2.4 Adaptability">4.2.4 Adaptability</a></li>
+        <li><a href="### 4.2.5 Safety Requirements">4.2.5 Safety Requirements</a></li>
+    </ul>
+  </ul>
+</li>
   <li><a href="# 5. PLANNING">5. PLANNING</a>
   <ul>
     <li><a href="## 5.1 Team Structure">5.1 Team Structure</a></li>
