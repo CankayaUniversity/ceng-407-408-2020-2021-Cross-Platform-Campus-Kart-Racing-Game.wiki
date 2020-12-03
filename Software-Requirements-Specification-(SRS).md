@@ -171,6 +171,18 @@ Devices must have and have at least 512MB of RAM.
 ## 2.3 Product Functions
 There are many options available to the player in the product. These options are explained in detail with diagrams.
 
+<p align="center">
+  <img  src="https://user-images.githubusercontent.com/72505613/101078680-89ac7480-35b7-11eb-909a-8502b4259a99.png">
+</p>
+
+**Singleplayer Mode:** It is the game mode in which the player will compete against artificial intelligence.
+
+<p align="center">
+  <img  src="https://user-images.githubusercontent.com/72505613/101079653-cf1d7180-35b8-11eb-8035-ba0f3e73773d.png">
+</p>
+
+**Multiplayer Mode:** It is the game mode in which the player will compete against artificial intelligence.
+
 	
 ## 2.4 User Characteristics
 
