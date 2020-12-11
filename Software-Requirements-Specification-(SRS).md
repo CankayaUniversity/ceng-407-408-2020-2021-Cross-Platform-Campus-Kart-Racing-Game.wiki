@@ -260,14 +260,25 @@ When the race starts, each NPC car will first calculate the path to a destinatio
 </p>
 
 
-## 3.5 Improvements and Additional Details
+## 3.5 Curvatures and Bumps
+Curved areas and realistic bumps in car racing, along with bends, maximize the gaming experience. If the control is not maintained correctly when driving at high speed, the vehicle may become unusable. For this reason, the curvatures and bumps on the racing fields are minimized. While doing this, real go-kart tracks have been researched and examined in detail.
 
-* A menu that will launch the game quickly. Two simple options: Single Mode and Multiplayer mode. After the mode is selected, the countdown for the race starts.
-* Sound effects for acceleration, braking, crash, race start countdown and finish.
-* One way to keep number of laps and show them during the race so that we know how many laps passed while the race was going on and when it ended.
-* A timer that shows how many minutes and seconds have passed since the race started.
-* Win / Loss screen and ranking chart after the race is over, based on what the player or computer has won.
-These features must be available in the final publishable version of the game.
+## 3.6 Overtaking the Car
+One of the important factors to win in racing games is successful overtaking. For this, we organize systems that will create overtaking situations for the player from the race track to the structure of their cars. In the next stage, the places of the checkpoint and final lines are chosen properly for overtaking. It is referred to as "the Field of Opponents", one of the subfields of artificial intelligence.
+
+## 3.7 Driving the Car without Going off the Road
+To drive in the track direction without any collision with the track edges, we must have repelling as well as attractive forces spread all over the track to keep the car on track. The repelling forces are concentrated on the edges of the track while the attractive forces are spread along the preferred navigational path. For example if our controller wants to follow the middle of the track throughout the race, the attractive forces are placed in the middle of the track along the length of the whole track. 
+
+
+## 3.8 Improvements and Additional Details
+*  A menu that will launch the game quickly. Two simple options: Single Mode and Multiplayer mode. After the mode is selected, the countdown for the race starts.
+*  Sound effects for acceleration, braking, crash, race start countdown and finish.
+*  One way to keep number of laps and show them during the race so that we know how many laps passed while the race was going on and when it ended.
+*  A timer that shows how many minutes and seconds have passed since the race started.
+*  Win / Loss screen and ranking chart after the race is over, based on what the player or computer has won.
+* These features must be available in the final publishable version of the game.
+
+
 
 # 4. SPECIFICATION OF REQUIREMENTS
 ## 4.1 External Interface Requirements
