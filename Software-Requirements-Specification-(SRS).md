@@ -231,9 +231,10 @@ In this project, requires minimum Android 4. 4+ for mobile devices, Windows 7 an
 	
 ## 2.6 Assumptions and Dependencies
 
-Server that can run on more than 1000 people or less than can be used in the project.More race environments can be added to the project.The game may be supported by other devices.These devices may be tablets,game consoles.
+We assume that the game server can handle at least 1.000 simultaneous connections for multi-user game.
 	
-# 3. ARTIFICIAL INTELLIGENCE	
+# 3. ARTIFICIAL INTELLIGENCE
+	
 ## 3.1 Introduction
 
 In this part of the document, you will see how artificial intelligence and NPCs work and how they interact with each other. Artificial Intelligence is getting more and more talked about both academically and technologically. Game artificial intelligence continues to develop depending on all these other developments.
@@ -305,7 +306,7 @@ Wired or wireless internet connection is required for multiplayer game mode.
 
 ### 4.1.5 Performance Requirements
 
-At least 30 FPS is aimed for a smooth gaming experience. Also, for a competitive multiplayer mode, the internet ping values should be below 100.
+At least 30 FPS is aimed for a smooth gaming experience. Also, for a competitive multiplayer mode, the internet ping values should be below 100ms.
 
 ## 4.2 Software System Attributes
 ### 4.2.1 Portability
