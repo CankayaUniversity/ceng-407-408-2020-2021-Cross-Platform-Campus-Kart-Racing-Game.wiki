@@ -25,7 +25,10 @@
     <li><a href="## 3.2 Non Playable Characters">3.2 Non Playable Characters</a></li>
     <li><a href="## 3.3 NPC Interaction with Players">3.3 NPC Interaction with Players</a></li>
     <li><a href="## 3.4 Pathfinding">3.4 Pathfinding</a></li>
-    <li><a href="## 3.5 Improvements and Additional Details">3.5 Improvements and Additional Details</a></li>
+    <li><a href="## 3.5 Curvatures and Bumps">3.5 Curvatures and Bumps</a></li>
+    <li><a href="## 3.6 Overtaking the Car">3.6 Overtaking the Car</a></li>
+    <li><a href="## 3.7 Driving the Car without Going off the Road">3.7 Driving the Car without Going off the Road</a></li>
+    <li><a href="## 3.8 Improvements and Additional Details">3.8 Improvements and Additional Details</a></li>
   </ul>
 </li>
   <li><a href="# 4. SPECIFICATION OF REQUIREMENTS">4. SPECIFICATION OF REQUIREMENTS</a>
