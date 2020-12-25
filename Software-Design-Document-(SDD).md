@@ -3,15 +3,15 @@
 <ul class="toc_list">
   <li><a href="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Cross-Platform-Campus-Kart-Racing-Game/wiki/Software-Design-Document-(SDD)#1introduction">1. INTRODUCTION</a>
   <ul>
-    <li><a href="## 1.1 Purpose">1.1 Purpose</a></li>
-    <li><a href="## 1.2 Scope of Project">1.2 Scope of Project</a></li>
-    <li><a href="## 1.3 Glossary">1.3 Glossary</a></li>
-    <li><a href="## 1.4 Motivation">1.4 Motivation</a></li>
+    <li><a href="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Cross-Platform-Campus-Kart-Racing-Game/wiki/Software-Design-Document-(SDD)#11purpose">1.1 Purpose</a></li>
+    <li><a href="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Cross-Platform-Campus-Kart-Racing-Game/wiki/Software-Design-Document-(SDD)#12scope">1.2 Scope of Project</a></li>
+    <li><a href="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Cross-Platform-Campus-Kart-Racing-Game/wiki/Software-Design-Document-(SDD)#13glossary">1.3 Glossary</a></li>
+    <li><a href="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Cross-Platform-Campus-Kart-Racing-Game/wiki/Software-Design-Document-(SDD)#14motivation">1.4 Motivation</a></li>
   </ul>
 </li>
-  <li><a href="# 2. ARCHITECTURAL APPROACH">2. ARCHITECTURAL APPROACH</a>
+  <li><a href="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Cross-Platform-Campus-Kart-Racing-Game/wiki/Software-Design-Document-(SDD)#2architectural-approach">2. ARCHITECTURAL APPROACH</a>
   <ul>
-    <li><a href="## 2.1 Simulation Design Approach">2.1 Simulation Design Approach</a></li>
+    <li><a href="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Cross-Platform-Campus-Kart-Racing-Game/wiki/Software-Design-Document-(SDD)#21simulation-design-approach">2.1 Simulation Design Approach</a></li>
         <ul>
         <li><a href="### 2.1.1 Benefits of Using Agile Method">2.1.1 Benefits of Using Agile Method</a></li>
         <li><a href="### 2.1.2 Class Diagram">2.1.2 Class Diagram</a></li>
