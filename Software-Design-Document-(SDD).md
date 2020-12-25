@@ -26,7 +26,7 @@
 
   <li><a href="# 3. USE CASE REALIZATIONS">3. USE CASE REALIZATIONS</a>
   <ul>
-    <li><a href="## 3.1 Brief Description of Figure 6">3.1 Brief Description of Figure 6</a></li>
+    <li><a href="## 3.1 Brief Description of Figure 6">https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Cross-Platform-Campus-Kart-Racing-Game/wiki/Software-Design-Document-(SDD)#31brief-description-of-figure-6</a></li>
          <ul>
         <li><a href="### 3.1.1 GUI Design">3.1.1 GUI Design</a></li>
         <li><a href="### 3.1.2 Environment Design">3.1.2 Environment Design</a></li>
