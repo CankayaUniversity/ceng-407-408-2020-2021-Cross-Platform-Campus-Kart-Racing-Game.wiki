@@ -62,9 +62,9 @@ The purpose of this Software Design Document is to provide detailed technical in
 ## 1.2	Scope
 
 This document contains details of CKRG.
-Unity Game Engine is used to combine the game's physics, sound, artificial intelligence and game scenes. Unity is widely used because it offers many options such as low system requirements and physics calculations.[7] Unity uses the C# infrastructure as its coding language. It also offers cross-platform support. For these reasons, we chose Unity as the game engine.
+Unity Game Engine is used to combine the game's physics, sound, artificial intelligence and game scenes. Unity is widely used because it offers many options such as low system requirements and physics calculations.[1] Unity uses the C# infrastructure as its coding language. It also offers cross-platform support. For these reasons, we chose Unity as the game engine.
 We will be using 3Ds Max and Blender as 3D modeling tools. Blender is an open source 3D modeling tool that requires low system requirements and allows you to model in any category. 3Ds Max, on the other hand, is a powerful 3D modeling tool developed by Autodesk, one of the leading companies in the industry.
-C # programming language will be used to create the script. C # is an object oriented programming language that offers a C-like experience developed by Microsoft.[8] 
+C # programming language will be used to create the script. C # is an object oriented programming language that offers a C-like experience developed by Microsoft.[2] 
 We will use the Photon Network infrastructure that is compatible with Unity, as the game offers in multiplayer mode other than single player mode. Photon Network is used by over 500,000 developers because it is easy to implement, self-documented and partially free.
 
 ## 1.3	Glossary
@@ -149,11 +149,11 @@ We used the Agile Management system in this project. In this form of project man
 
 During the project, user participation is encouraged, making it easier to identify problems and make the experience more systematic for the team. There is feedback throughout the whole process, so progress is made.Thanks to this methodology, development is cared for from the very beginning of the project and major problems are avoided.
 
-**Teamwork:** Team members work together. Everyone knows everyone's duty. The probability of problems is minimized.
-**Improvements:** Various improvements are continuously made and tested in cycles to reveal the final product.
-**Client Side:** A client is closely involved in development and can change requirements or accept the team's suggestions.
-**Distribution of Work:** The project consists of small cycles (Sprints).
-**Flexibility:** The scope of the project can be changed and transferred according to the client's request or variables. Flexibility can be provided according to feedback or other situations.
+**Teamwork:** Team members work together. Everyone knows everyone's duty. The probability of problems is minimized.<br>
+**Improvements:** Various improvements are continuously made and tested in cycles to reveal the final product.<br>
+**Client Side:** A client is closely involved in development and can change requirements or accept the team's suggestions.<br>
+**Distribution of Work:** The project consists of small cycles (Sprints).<br>
+**Flexibility:** The scope of the project can be changed and transferred according to the client's request or variables. Flexibility can be provided according to feedback or other situations.<br>
 
 Gantt charts are used to plan projects of all sizes and are a useful way to show what work is planned on a given day.
 
