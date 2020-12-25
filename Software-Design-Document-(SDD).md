@@ -262,22 +262,21 @@ In this project, tools such as Blender and 3Ds Max were used to model the racing
 In addition, another factor that makes a game look realistic is lighting. Skybox will be used for a realistic sky view in the game. Skybox method is to combine six different photos in skybox system to obtain a cuboid shape.
 
 <p align="center">
-  <img  src="https://user-images.githubusercontent.com/72505613/103140307-f9fd7000-46f5-11eb-8d17-5ee060b44667.jpg)">
+  <img  src="https://user-images.githubusercontent.com/72505613/103140345-9293f000-46f6-11eb-8334-1c532364eece.jpg">
 </p>
-
-
 
 
 Baked lighting system, which is better in terms of project performance, was used. Baked Lighting system, a light setting is made according to the positions of static (non-moving) objects in the scene and recorded according to these settings. In this way, the game engine memorizes the lighting and does not consume additional power for the lighting. This improves game performance.
 The following objects are the  design object samples from our game:
 
 <p align="center">
-  <img  src="https://user-images.githubusercontent.com/72505613/103140320-22856a00-46f6-11eb-8161-82e1c7dcbee2.jpg)">
+  <img  src="https://user-images.githubusercontent.com/72505613/103140320-22856a00-46f6-11eb-8161-82e1c7dcbee2.jpg">
 </p>
 
 <p align="center">
-  <img  src="https://user-images.githubusercontent.com/72505613/103140327-3204b300-46f6-11eb-8a04-1948ac2cd9c8.jpg)">
+  <img  src="https://user-images.githubusercontent.com/72505613/103140327-3204b300-46f6-11eb-8a04-1948ac2cd9c8.jpg">
 </p>
+
 
 # 5	REFERENCES
 
