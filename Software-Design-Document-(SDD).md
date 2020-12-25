@@ -69,6 +69,71 @@ We will use the Photon Network infrastructure that is compatible with Unity, as 
 
 ## 1.3	Glossary
 
+<table style="width: 713px;">
+<tbody>
+<tr style="height: 23px;">
+<td style="width: 83px; height: 23px;"><strong>Expression</strong></td>
+<td style="width: 580px; height: 23px;"><strong>Meaning</strong></td>
+</tr>
+<tr style="height: 23px;">
+<td style="width: 83px; height: 23px;"><strong>CKRG</strong></td>
+<td style="width: 580px; height: 23px;">Campus Kart Racing Game</td>
+</tr>
+<tr style="height: 23px;">
+<td style="width: 83px; height: 23px;"><strong>AI</strong></td>
+<td style="width: 580px; height: 23px;">Artificial Intelligence</td>
+</tr>
+<tr style="height: 23px;">
+<td style="width: 83px; height: 23px;"><strong>CPG</strong></td>
+<td style="width: 580px; height: 23px;">Cross Platform Game</td>
+</tr>
+<tr style="height: 23px;">
+<td style="width: 83px; height: 23px;"><strong>NPC</strong></td>
+<td style="width: 580px; height: 23px;">Non Playable Character (Controlled by AI) </td>
+</tr>
+<tr style="height: 23px;">
+<td style="width: 83px; height: 23px;"><strong>GUI</strong></td>
+<td style="width: 580px; height: 23px;">Graphical User Interface</td>
+</tr>
+<tr style="height: 23px;">
+<td style="width: 83px; height: 23px;"><strong>SDD</strong></td>
+<td style="width: 580px; height: 23px;">Software Design Document</td>
+</tr>
+<tr style="height: 23px;">
+<td style="width: 83px; height: 23px;"><strong>UML</strong></td>
+<td style="width: 580px; height: 23px;">Unified Modelling Language (Used in Software Engineering)</td>
+</tr>
+<tr style="height: 23px;">
+<td style="width: 83px; height: 23px;"><strong>PUN</strong></td>
+<td style="width: 580px; height: 23px;">Photon Unity Networking </td>
+</tr>
+<tr style="height: 23px;">
+<td style="width: 83px; height: 23px;"><strong>MP</strong></td>
+<td style="width: 580px; height: 23px;">Multiplayer</td>
+</tr>
+<tr style="height: 23px;">
+<td style="width: 83px; height: 23px;"><strong>OS</strong></td>
+<td style="width: 580px; height: 23px;">Operating System</td>
+</tr>
+<tr style="height: 23px;">
+<td style="width: 83px; height: 23px;"><strong>SP</strong></td>
+<td style="width: 580px; height: 23px;">Single Player</td>
+</tr>
+<tr style="height: 23px;">
+<td style="width: 83px; height: 23px;"><strong>OS</strong></td>
+<td style="width: 580px; height: 23px;">Operating System</td>
+</tr>
+<tr style="height: 23px;">
+<td style="width: 83px; height: 23px;"><strong>PC</strong></td>
+<td style="width: 580px; height: 23px;">Personal Computer</td>
+</tr>
+<tr style="height: 23px;">
+<td style="width: 83px; height: 23px;"><strong>RAM</strong></td>
+<td style="width: 580px; height: 23px;">Random Access Memory</td>
+</tr>
+</tbody>
+</table>
+
 ## 1.4	Motivation
 
 We are a group of seniors interested in gaming in the computer engineering department. As a group, our goal is to provide players with a playable, fun and competitive racing game experience. For this purpose, we chose Unity as the game engine we are familiar with as a group.We did research and purchased courses to make up for our shortcomings in racing game mechanics. We learn to use 3D modeling tools for designs. We are considering getting professional help in the points we are missing.
