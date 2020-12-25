@@ -1,7 +1,7 @@
 <div id="toc_container">
 <p class="toc_title">Table of Contents</p>
 <ul class="toc_list">
-  <li><a href="# 1. INTRODUCTION">1. INTRODUCTION</a>
+  <li><a href="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Cross-Platform-Campus-Kart-Racing-Game/wiki/Software-Design-Document-(SDD)#1introduction">1. INTRODUCTION</a>
   <ul>
     <li><a href="## 1.1 Purpose">1.1 Purpose</a></li>
     <li><a href="## 1.2 Scope of Project">1.2 Scope of Project</a></li>
@@ -23,7 +23,7 @@
         </ul>
   </ul>
 </li>
-https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Cross-Platform-Campus-Kart-Racing-Game/wiki/Software-Design-Document-(SDD)#31brief-description-of-figure-6
+
   <li><a href="# 3. USE CASE REALIZATIONS">3. USE CASE REALIZATIONS</a>
   <ul>
     <li><a href="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Cross-Platform-Campus-Kart-Racing-Game/wiki/Software-Design-Document-(SDD)#31brief-description-of-figure-6">3.1 Brief Description of Figure 6</a></li>
