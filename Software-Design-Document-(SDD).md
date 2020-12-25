@@ -13,35 +13,35 @@
   <ul>
     <li><a href="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Cross-Platform-Campus-Kart-Racing-Game/wiki/Software-Design-Document-(SDD)#21simulation-design-approach">2.1 Simulation Design Approach</a></li>
         <ul>
-        <li><a href="### 2.1.1 Benefits of Using Agile Method">2.1.1 Benefits of Using Agile Method</a></li>
-        <li><a href="### 2.1.2 Class Diagram">2.1.2 Class Diagram</a></li>
+        <li><a href="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Cross-Platform-Campus-Kart-Racing-Game/wiki/Software-Design-Document-(SDD)#211benefits-of-using-agile-method">2.1.1 Benefits of Using Agile Method</a></li>
+        <li><a href="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Cross-Platform-Campus-Kart-Racing-Game/wiki/Software-Design-Document-(SDD)#212class-diagram">2.1.2 Class Diagram</a></li>
         </ul>
-    <li><a href="## 2.2 Architectural Estimated Work Patterns">2.2 Architectural Estimated Work Patterns</a></li>
+    <li><a href="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Cross-Platform-Campus-Kart-Racing-Game/wiki/Software-Design-Document-(SDD)#22architectural-estimated-work-patterns">2.2 Architectural Estimated Work Patterns</a></li>
         <ul>
-        <li><a href="### 2.2.1 Physics and Movement">2.2.1 Physics and Movement</a></li>
-        <li><a href="### 2.2.2 Network and Synchronization">2.2.2 Network and Synchronization</a></li>
+        <li><a href="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Cross-Platform-Campus-Kart-Racing-Game/wiki/Software-Design-Document-(SDD)#221physics-and-movement">2.2.1 Physics and Movement</a></li>
+        <li><a href="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Cross-Platform-Campus-Kart-Racing-Game/wiki/Software-Design-Document-(SDD)#222network-and-synchronization">2.2.2 Network and Synchronization</a></li>
         </ul>
   </ul>
 </li>
 
-  <li><a href="# 3. USE CASE REALIZATIONS">3. USE CASE REALIZATIONS</a>
+  <li><a href="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Cross-Platform-Campus-Kart-Racing-Game/wiki/Software-Design-Document-(SDD)#3use-case-realizations">3. USE CASE REALIZATIONS</a>
   <ul>
     <li><a href="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Cross-Platform-Campus-Kart-Racing-Game/wiki/Software-Design-Document-(SDD)#31brief-description-of-figure-6">3.1 Brief Description of Figure 6</a></li>
          <ul>
-        <li><a href="### 3.1.1 GUI Design">3.1.1 GUI Design</a></li>
-        <li><a href="### 3.1.2 Environment Design">3.1.2 Environment Design</a></li>
-        <li><a href="### 3.1.3 Racing Design">3.1.3 Racing Design</a></li>
-        <li><a href="### 3.1.4 Player Design">3.1.4 Player Design</a></li>
+        <li><a href="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Cross-Platform-Campus-Kart-Racing-Game/wiki/Software-Design-Document-(SDD)#311gui-design">3.1.1 GUI Design</a></li>
+        <li><a href="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Cross-Platform-Campus-Kart-Racing-Game/wiki/Software-Design-Document-(SDD)#312environment-design">3.1.2 Environment Design</a></li>
+        <li><a href="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Cross-Platform-Campus-Kart-Racing-Game/wiki/Software-Design-Document-(SDD)#313racing-design">3.1.3 Racing Design</a></li>
+        <li><a href="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Cross-Platform-Campus-Kart-Racing-Game/wiki/Software-Design-Document-(SDD)#314player-design">3.1.4 Player Design</a></li>
         </ul>
   </ul>
 </li>
-  <li><a href="# 4. ENVIRONMENT">4. ENVIRONMENT</a>
+  <li><a href="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Cross-Platform-Campus-Kart-Racing-Game/wiki/Software-Design-Document-(SDD)#4environment">4. ENVIRONMENT</a>
   <ul>
-    <li><a href="## 4.1 Modelling Environment">4.1 Modelling Environment</a></li>
+    <li><a href="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Cross-Platform-Campus-Kart-Racing-Game/wiki/Software-Design-Document-(SDD)#41modelling-environment">4.1 Modelling Environment</a></li>
    
   </ul>
 </li>
-<li><a href="# 5. REFERENCES">5. REFERENCES</a></li>
+<li><a href="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Cross-Platform-Campus-Kart-Racing-Game/wiki/Software-Design-Document-(SDD)#5references">5. REFERENCES</a></li>
 </ul>
 </div>
 
