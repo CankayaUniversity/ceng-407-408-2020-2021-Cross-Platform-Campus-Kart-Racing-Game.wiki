@@ -12,7 +12,10 @@
 * [Project Work Plan](https://docs.google.com/spreadsheets/d/1UTiqEYQEeKHOq9R4M11nboiCOmJrbkwKzvdBhHjO9iI/edit?usp=sharing)  
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Cross-Platform-Campus-Kart-Racing-Game/wiki/Literature-Review)
 * [Software Requirements Specifications](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Cross-Platform-Campus-Kart-Racing-Game/wiki/Software-Requirements-Specification-(SRS))
-* [Project Web Page](https://campusgokart.wixsite.com/gokartgame)  
+* [Project Web Page](https://campusgokart.wixsite.com/gokartgame)
+* [Software Design Document](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Cross-Platform-Campus-Kart-Racing-Game/wiki/Software-Design-Document-(SDD))  
+
+
 
 
 
