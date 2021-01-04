@@ -638,35 +638,29 @@ The following objects are the  design object samples from our game:
 
 # 3.5 REFERENCES
 
-[1]"2020 Video Game Industry Statistics, Trends & Data", WePC, 2020. [Online]. Available:
-https://www.wepc.com/news/video-game-statistics/. [Accessed: 06- Nov- 2020].
+[1]"2020 Video Game Industry Statistics, Trends & Data", WePC, 2020. [Online]. Available:https://www.wepc.com/news/video-game-statistics/. [Accessed: 06- Nov- 2020]
+
 [2]"List of video games that support cross-platform play", En.wikipedia.org, 2020. [Online].
-Available:
-https://en.wikipedia.org/wiki/List_of_video_games_that_support_cross-platform_play.
-[Accessed: 06- Nov- 2020].
-[3]V. Yanev, "Video Game Demographics - 25 Powerful Stats for 2020", TechJury, 2020.
-[Online]. Available: https://techjury.net/blog/video-game-demographics/#gref. [Accessed: 06-
-Nov- 2020].
-[4]S. D'Ambra, "What is Cross Platform Development?", ClearTech Interactive, 2020.
-[Online]. Available: https://www.cleart.com/what-is-cross-platform-development.html.
-[Accessed: 06- Nov- 2020].
-[5]"Game engine", En.wikipedia.org, 2020. [Online]. Available:
-https://en.wikipedia.org/wiki/Game_engine. [Accessed: 06- Nov- 2020].
-[6]N. Bonfiglio, "DeepMind partners with gaming company for AI research", The Daily Dot,
-2020. [Online]. Available: https://www.dailydot.com/debug/unity-deempind-ai/. [Accessed:
-06- Nov- 2020].
-[7]"Game Mechanics in Racing Game: Research", UKDiss.com, 2020. [Online]. Available:
-https://ukdiss.com/examples/research-on-game-mechanics-in-racing-games.php. [Accessed:
-06- Nov- 2020].
-[8]"Burnout (video game)", En.wikipedia.org, 2020. [Online]. Available:
-https://en.wikipedia.org/wiki/Burnout_(video_game). [Accessed: 06- Nov- 2020].
+Available:https://en.wikipedia.org/wiki/List_of_video_games_that_support_cross-platform_play.[Accessed: 06- Nov- 2020]
+
+[3]V. Yanev, "Video Game Demographics - 25 Powerful Stats for 2020", TechJury, 2020. [Online]. Available: https://techjury.net/blog/video-game-demographics/#gref. [Accessed: 06-Nov- 2020].
+
+[4]S. D'Ambra, "What is Cross Platform Development?", ClearTech Interactive, 2020.[Online]. Available: https://www.cleart.com/what-is-cross-platform-development.html.[Accessed: 06- Nov- 2020].
+
+[5]"Game engine", En.wikipedia.org, 2020. [Online]. Available:https://en.wikipedia.org/wiki/Game_engine. [Accessed: 06- Nov- 2020].
+
+[6]N. Bonfiglio, "DeepMind partners with gaming company for AI research", The Daily Dot,2020. [Online]. Available: https://www.dailydot.com/debug/unity-deempind-ai/. [Accessed:06- Nov- 2020].
+
+[7]"Game Mechanics in Racing Game: Research", UKDiss.com, 2020. [Online]. Available:https://ukdiss.com/examples/research-on-game-mechanics-in-racing-games.php. [Accessed:06- Nov- 2020].
+
+[8]"Burnout (video game)", En.wikipedia.org, 2020. [Online]. Available:https://en.wikipedia.org/wiki/Burnout_(video_game). [Accessed: 06- Nov- 2020].
+
 [9] IEEE Std 830-1998, IEEE Recommended Practice for Software Requirements Specifications.
-[10] U. Technologies, “Unity User Manual (2019.4 LTS),” Unity. [Online]. Available:
-https://docs.unity3d.com/Manual/. [Accessed: 25-Dec-2020].
-[11] “C Sharp (programming language),” Wikipedia, 04-Dec-2020. [Online]. Available:
-https://en.wikipedia.org/wiki/C_Sharp_(programming_language). [Accessed:
-25-Dec-2020].
-[12] U. Technologies, “Vector3,” Unity. [Online]. Available:
-https://docs.unity3d.com/ScriptReference/Vector3.html. [Accessed: 25-Dec-2020].
-[13] U. Technologies, “AnimationCurve,” Unity. [Online]. Available:
-https://docs.unity3d.com/ScriptReference/AnimationCurve.html. [Accessed: 25-Dec-2020].
+
+[10] U. Technologies, “Unity User Manual (2019.4 LTS),” Unity. [Online]. Available:https://docs.unity3d.com/Manual/. [Accessed: 25-Dec-2020].
+
+[11] “C Sharp (programming language),” Wikipedia, 04-Dec-2020. [Online]. Available:https://en.wikipedia.org/wiki/C_Sharp_(programming_language). [Accessed:25-Dec-2020].
+
+[12] U. Technologies, “Vector3,” Unity. [Online]. Available:https://docs.unity3d.com/ScriptReference/Vector3.html. [Accessed: 25-Dec-2020].
+
+[13] U. Technologies, “AnimationCurve,” Unity. [Online]. Available:https://docs.unity3d.com/ScriptReference/AnimationCurve.html. [Accessed: 25-Dec-2020].
