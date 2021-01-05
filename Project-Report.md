@@ -1,5 +1,9 @@
 <h1 align="center">
- PROJECT REPORT
+ Project Report<br>
+for<br>
+CAMPUS KART RACING GAME<br>
+(CKRG)
+
 </h1>
 
 <h3>
