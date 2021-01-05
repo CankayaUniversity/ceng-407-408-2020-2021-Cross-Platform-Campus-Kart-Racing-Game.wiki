@@ -166,7 +166,7 @@ CKRG is a cross-platform racing game with single player and multiplayer modes. T
 
 ### 2.1.4 Overview of Document
 
-This document gives a general description of CKRG. Also, this document is prepared in accordance with the IEEE Std. 830-1998, IEEE Recommended Practice for Software Requirements Specifications. [1]
+This document gives a general description of CKRG. Also, this document is prepared in accordance with the IEEE Std. 830-1998, IEEE Recommended Practice for Software Requirements Specifications. [9]
 This SRS document of our project consists of 7 sections. In the first part, there is general introduction information of the project. Overall description section is the 2nd section. Detailed explanations about artificial intelligence can be found in section 3. In 4 chapters, the requirements required for this project are explained clearly. Project planning and references information is at the end of the document.
 
 # 2.2 OVERALL DESCRIPTION
@@ -421,9 +421,9 @@ The purpose of this Software Design Document is to provide detailed technical in
 ## 3.1.2 Scope
 
 This document contains details of CKRG.
-Unity Game Engine is used to combine the game's physics, sound, artificial intelligence and game scenes. Unity is widely used because it offers many options such as low system requirements and physics calculations.[1] Unity uses the C# infrastructure as its coding language. It also offers cross-platform support. For these reasons, we chose Unity as the game engine.
+Unity Game Engine is used to combine the game's physics, sound, artificial intelligence and game scenes. Unity is widely used because it offers many options such as low system requirements and physics calculations.[10] Unity uses the C# infrastructure as its coding language. It also offers cross-platform support. For these reasons, we chose Unity as the game engine.
 We will be using 3Ds Max and Blender as 3D modeling tools. Blender is an open source 3D modeling tool that requires low system requirements and allows you to model in any category. 3Ds Max, on the other hand, is a powerful 3D modeling tool developed by Autodesk, one of the leading companies in the industry.
-C # programming language will be used to create the script. C # is an object oriented programming language that offers a C-like experience developed by Microsoft.[2] 
+C # programming language will be used to create the script. C # is an object oriented programming language that offers a C-like experience developed by Microsoft.[11] 
 We will use the Photon Network infrastructure that is compatible with Unity, as the game offers in multiplayer mode other than single player mode. Photon Network is used by over 500,000 developers because it is easy to implement, self-documented and partially free.
 
 ## 3.1.3 Glossary
@@ -532,7 +532,7 @@ In the figure above, the connections between classes are shown clearly. But this
 
 ### 3.2.2.1 Physics and Movement
 
-The physics of the car is calculated using three-dimensional vectors (Vector3 [3]) in
+The physics of the car is calculated using three-dimensional vectors (Vector3 [12]) in
 the CarController script. The physical attributes of the car are:
 
 * Mass (float mass)
@@ -540,7 +540,7 @@ the CarController script. The physical attributes of the car are:
 * Position (Vector3 position)
 * Forward (Vector3 forward)
 * Upward (Vector3 upward)
-A car also has some motion attributes. An AnimationCurve [4] is a curve that can be edited
+A car also has some motion attributes. An AnimationCurve [13] is a curve that can be edited
 directly in the graphic. The following are the car's motion attributes:
 
 * Acceleration / backward acceleration (float acceleration / backAcceleration)
@@ -636,7 +636,7 @@ The following objects are the  design object samples from our game:
   <img  src="https://user-images.githubusercontent.com/72505613/103140327-3204b300-46f6-11eb-8a04-1948ac2cd9c8.jpg">
 </p>
 
-# 3.5 REFERENCES
+# 4. REFERENCES
 
 [1]"2020 Video Game Industry Statistics, Trends & Data", WePC, 2020. [Online]. Available:https://www.wepc.com/news/video-game-statistics/. [Accessed: 06- Nov- 2020]
 
