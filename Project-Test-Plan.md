@@ -542,8 +542,1332 @@ Players can turn the music sound(car etc.) on or off with the button.
 Players use it to change the vehicle color.
 #### 6.1.1.11 Change Part Button (GUI.CGN.BTN)
 Players can install new parts on the vehicle.
-> #### 6.1.1.12 Change Nickname Button (GUI.NCK.BTN)
+#### 6.1.1.12 Change Nickname Button (GUI.NCK.BTN)
 Players can set their nickname.
+
+### 6.1.2 Test Cases
+<table border="2">
+<tbody>
+<tr style="height: 31px;">
+<td style="height: 31px;">
+<p><strong>TC ID</strong></p>
+</td>
+<td style="height: 31px;">
+<p><strong>Requirements</strong></p>
+</td>
+<td style="height: 31px;">
+<p><strong>Priority</strong></p>
+</td>
+<td style="height: 31px;">
+<p><strong>Scenario Description</strong></p>
+</td>
+</tr>
+<tr style="height: 31px;">
+<td style="height: 31px;">
+<p><span style="font-weight: 400;">GUI.PSP.BTN</span></p>
+</td>
+<td style="height: 31px;">
+<p><em><span style="font-weight: 400;">3.2.1</span></em></p>
+</td>
+<td style="height: 31px;">
+<p><span style="font-weight: 400;">H</span></p>
+</td>
+<td style="height: 31px;">
+<p><em><span style="font-weight: 400;">Select &ldquo;Play Single Player&ldquo; button. After selecting, &ldquo;Set Nick Name&ldquo; will be displayed</span></em></p>
+</td>
+</tr>
+<tr style="height: 31px;">
+<td style="height: 31px;">
+<p><span style="font-weight: 400;">GUI.PMP.BTN</span></p>
+</td>
+<td style="height: 31px;">
+<p><span style="font-weight: 400;">3.2.2</span></p>
+</td>
+<td style="height: 31px;">
+<p><span style="font-weight: 400;">H</span></p>
+</td>
+<td style="height: 31px;">
+<p><em><span style="font-weight: 400;">Select &ldquo; Play Multi Player &ldquo; button. After selecting, &ldquo;Game Lobby&ldquo; will be displayed</span></em></p>
+</td>
+</tr>
+<tr style="height: 31px;">
+<td style="height: 31px;">
+<p><span style="font-weight: 400;">GUI.CST.BTN</span></p>
+</td>
+<td style="height: 31px;">
+<p><span style="font-weight: 400;">3.2.3</span></p>
+</td>
+<td style="height: 31px;">
+<p><span style="font-weight: 400;">H</span></p>
+</td>
+<td style="height: 31px;">
+<p><em><span style="font-weight: 400;">Select &ldquo; Customize &ldquo; button. After selecting, &ldquo;Change Color and Change Part&ldquo; will be displayed</span></em></p>
+</td>
+</tr>
+<tr style="height: 31px;">
+<td style="height: 31px;">
+<p><span style="font-weight: 400;">GUI.OPT.BTN</span></p>
+</td>
+<td style="height: 31px;">
+<p><span style="font-weight: 400;">3.2.4</span></p>
+</td>
+<td style="height: 31px;">
+<p><span style="font-weight: 400;">H</span></p>
+</td>
+<td style="height: 31px;">
+<p><em><span style="font-weight: 400;">Select &ldquo; Options &ldquo; button. After selecting, &ldquo;Game Settings Panel&ldquo; will be displayed</span></em></p>
+</td>
+</tr>
+<tr style="height: 31px;">
+<td style="height: 31px;">
+<p><span style="font-weight: 400;">GUI.EXT.BTN</span></p>
+</td>
+<td style="height: 31px;">
+<p><span style="font-weight: 400;">3.2.5</span></p>
+</td>
+<td style="height: 31px;">
+<p><span style="font-weight: 400;">H</span></p>
+</td>
+<td style="height: 31px;">
+<p><em><span style="font-weight: 400;">Select &ldquo; Exit&ldquo; button. After selecting, the game will be closed.</span></em></p>
+</td>
+</tr>
+<tr style="height: 31px;">
+<td style="height: 31px;">
+<p><span style="font-weight: 400;">GUI.PAU.BTN</span></p>
+</td>
+<td style="height: 31px;">
+<p><span style="font-weight: 400;">3.2.6</span></p>
+</td>
+<td style="height: 31px;">
+<p><span style="font-weight: 400;">M</span></p>
+</td>
+<td style="height: 31px;">
+<p><em><span style="font-weight: 400;">Select &ldquo; Pause&ldquo; button. </span></em><span style="font-weight: 400;">Pause the game if it is in the single player mode.</span></p>
+</td>
+</tr>
+<tr style="height: 31px;">
+<td style="height: 31px;">
+<p><span style="font-weight: 400;">GUI.CNT.BTN</span></p>
+</td>
+<td style="height: 31px;">
+<p><span style="font-weight: 400;">3.2.7</span></p>
+</td>
+<td style="height: 31px;">
+<p><span style="font-weight: 400;">M</span></p>
+</td>
+<td style="height: 31px;">
+<p><em><span style="font-weight: 400;">Select &ldquo; Continue&ldquo; button. Continue </span></em><span style="font-weight: 400;">the game if it is in the single player mode.</span></p>
+</td>
+</tr>
+<tr style="height: 31px;">
+<td style="height: 31px;">
+<p><span style="font-weight: 400;">GUI.MSC.BTN</span></p>
+</td>
+<td style="height: 31px;">
+<p><span style="font-weight: 400;">3.2.8</span></p>
+</td>
+<td style="height: 31px;">
+<p><span style="font-weight: 400;">L</span></p>
+</td>
+<td style="height: 31px;">
+<p><em><span style="font-weight: 400;">Select &ldquo; Music On/Off&ldquo; button. After selecting, the music will be closed or opened</span></em></p>
+</td>
+</tr>
+<tr style="height: 31px;">
+<td style="height: 31px;">
+<p><span style="font-weight: 400;">GUI.SND.BTN</span></p>
+</td>
+<td style="height: 31px;">
+<p><span style="font-weight: 400;">3.2.9</span></p>
+</td>
+<td style="height: 31px;">
+<p><span style="font-weight: 400;">L</span></p>
+</td>
+<td style="height: 31px;">
+<p><em><span style="font-weight: 400;">Select &ldquo; SoundOn/Off&ldquo; button. After selecting, the sound effects will be closed or opened</span></em></p>
+</td>
+</tr>
+<tr style="height: 31px;">
+<td style="height: 31px;">
+<p><span style="font-weight: 400;">GUI.CLR.BTN</span></p>
+</td>
+<td style="height: 31px;">
+<p><span style="font-weight: 400;">3.2.10</span></p>
+</td>
+<td style="height: 31px;">
+<p><span style="font-weight: 400;">H</span></p>
+</td>
+<td style="height: 31px;">
+<p><em><span style="font-weight: 400;">Select &ldquo; Select Color &ldquo; button. After selecting, the car color effects will change.</span></em></p>
+</td>
+</tr>
+<tr style="height: 31px;">
+<td style="height: 31px;">
+<p><span style="font-weight: 400;">GUI.CGN.BTN</span></p>
+</td>
+<td style="height: 31px;">
+<p><span style="font-weight: 400;">3.2.11</span></p>
+</td>
+<td style="height: 31px;">
+<p><span style="font-weight: 400;">H</span></p>
+</td>
+<td style="height: 31px;">
+<p><em><span style="font-weight: 400;">Select &ldquo; Change Parts &ldquo; button. After selecting, the part will be added to the vehicle.</span></em></p>
+</td>
+</tr>
+<tr style="height: 32px;">
+<td style="height: 32px;">
+<p><span style="font-weight: 400;">GUI.NCK.BTN</span></p>
+</td>
+<td style="height: 32px;">
+<p><span style="font-weight: 400;">3.2.12</span></p>
+</td>
+<td style="height: 32px;">
+<p><span style="font-weight: 400;">H</span></p>
+</td>
+<td style="height: 32px;">
+<p><em><span style="font-weight: 400;">Select &ldquo; Set Nickname &ldquo; button. After selecting, the player has a nickname.</span></em></p>
+</td>
+</tr>
+</tbody>
+</table>
+
+# 7.Detailed Test Cases
+## 7.1 GUI.PSP.BTN
+<table>
+<tbody>
+<tr>
+<td>
+<p><strong>TC_ID</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">GUI.PSP.BTN</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Purpose</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">It is to check whether players play single player mode or not without any problem</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Requirements</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">3.2.1</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Priority</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">High</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Estimated Time Needed</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">3 Minutes</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Dependency</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">GUI.NCK.BTN should be passed</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Setup</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Non-playable character should be created</span></p>
+</td>
+</tr>
+<tr>
+<td rowspan="4">
+<p><strong>Procedure</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">[A01] Open the game</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">[A02] Select &ldquo;Play Single Player&rdquo; button</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">[A03] Select &ldquo;Set Nick Name&rdquo;</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [V01] Observe that players can play with non-playable character on selected mode&nbsp;</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Cleanup</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Exit single player mode</span></p>
+</td>
+</tr>
+</tbody>
+</table>
+
+## 7.2 GUI.PMP.BTN
+<table>
+<tbody>
+<tr>
+<td>
+<p><strong>TC_ID</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">GUI.PMP.BTN</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Purpose</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">It is to check whether players play multi player mode or not without any problem</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Requirements</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">3.2.2</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Priority</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">High.</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Estimated Time Needed</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">5 Minutes</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Dependency</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">None</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Setup</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">The server must be installed.Also,an internet connection is required.</span></p>
+</td>
+</tr>
+<tr>
+<td rowspan="4">
+<p><strong>Procedure</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">[A01] Open the game</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">[A02] Select &ldquo;Play Multi Player&rdquo; button</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">[A03] Select &ldquo;Game Lobby&rdquo; button</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [V01] Observe that players can play multi player mode with other players without any problem</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Cleanup</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Exit multi player mode</span></p>
+</td>
+</tr>
+</tbody>
+</table>
+
+## 7.3 GUI.CST.BTN
+
+<table border ="2">
+<tbody>
+<tr>
+<td>
+<p><strong>TC_ID</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">GUI.CST.BTN</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Purpose</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">It is to check whether the vehicle is customized or not with desired customization</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Requirements</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">3.2.3</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Priority</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">High.</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Estimated Time Needed</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">5 Minutes</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Dependency</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">GUI.CLR.BTN and GUI.CGN.BTN should be passed</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Setup</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">None</span></p>
+</td>
+</tr>
+<tr>
+<td rowspan="5">
+<p><strong>Procedure</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">[A01] Open the game</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">[A02] Select &ldquo;Customize&rdquo; button</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">[A03] Select &ldquo;Change Color and Change Part&rdquo; button</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [A04] Customize the vehicle</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [V01] Observe that the vehicle is customized with desired customization</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Cleanup</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Exit customize screen</span></p>
+</td>
+</tr>
+</tbody>
+</table>
+
+## 7.4 GUI.OPT.BTN
+
+<table border ="2">
+<tbody>
+<tr>
+<td>
+<p><strong>TC_ID</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">GUI.OPT.BTN</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Purpose</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">It is to check whether the settings such as resolution,texture quality are done or not without any problem</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Requirements</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">3.2.4</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Priority</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">High</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Estimated Time Needed</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">3 Minutes</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Dependency</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">None</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Setup</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">None</span></p>
+</td>
+</tr>
+<tr>
+<td rowspan="4">
+<p><strong>Procedure</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">[A01] Open the game</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">[A02] Select &ldquo;Options&rdquo; button</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">[A03] Do the necessary settings such as resolution,texture quality</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [V01] Observe that the settings such as texture quality,resolution are done by players</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Cleanup</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Exit options screen</span></p>
+</td>
+</tr>
+</tbody>
+</table>
+
+## 7.5 GUI.EXT.BTN
+<table border="2">
+<tbody>
+<tr>
+<td>
+<p><strong>TC_ID</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">GUI.EXT.BTN</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Purpose</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">It is to check whether players exit the game or not without any problem</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Requirements</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">3.2.5</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Priority</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">High</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Estimated Time Needed</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">2 Minutes</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Dependency</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">None</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Setup</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">None</span></p>
+</td>
+</tr>
+<tr>
+<td rowspan="3">
+<p><strong>Procedure</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">[A01] Open the game</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [A02] Select &ldquo;exit&rdquo; button</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [V01] Observe that players exit the game</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Cleanup</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Exit the game</span></p>
+</td>
+</tr>
+</tbody>
+</table>
+
+## 7.6 GUI.PAU.BTN
+
+<table border="2">
+<tbody>
+<tr>
+<td>
+<p><strong>TC_ID</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">GUI.PAU.BTN</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Purpose</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">It is to check whether the game is stopped by players or not without any problem</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Requirements</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">3.2.6</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Priority</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Medium</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Estimated Time Needed</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">5 Minutes</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Dependency</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">GUI.PSP.BTN should be passed</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Setup</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">None</span></p>
+</td>
+</tr>
+<tr>
+<td rowspan="4">
+<p><strong>Procedure</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">[A01] Open the game</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">[A02] Open single player mode</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">[A03] Tap &ldquo;pause&rdquo; button on game screen</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [V01] Observe that the game is stopped by players on single player mode</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Cleanup</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Exit single player mode</span></p>
+</td>
+</tr>
+</tbody>
+</table>
+
+
+## 7.7 GUI.CNT.BTN
+
+<table border="2"> 
+<tbody>
+<tr>
+<td>
+<p><strong>TC_ID</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">GUI.CNT.BTN</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Purpose</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">It is to check whether the game that is stopped can be continued by players or not without any problem</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Requirements</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">3.2.7</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Priority</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Medium</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Estimated Time Needed</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">5 Minutes</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Dependency</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">GUI.PAU.BTN should be passed</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Setup</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">None</span></p>
+</td>
+</tr>
+<tr>
+<td rowspan="5">
+<p><strong>Procedure</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">[A01] Open the game</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">[A02] Open &ldquo;Play Single Player&rdquo; button</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">[A03] Tap &ldquo;pause&rdquo; button on game screen</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [A04] Tap &ldquo;continue&rdquo; button on game screen</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [V01] Observe that the stopped game is continued by players on single player mode</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Cleanup</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Exit single player mode</span></p>
+</td>
+</tr>
+</tbody>
+</table>
+
+## 7.8 GUI.MSC.BTN
+<table border="2">
+<tbody>
+<tr>
+<td>
+<p><strong>TC_ID</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">GUI.MSC.BTN</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Purpose</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">It is to check whether the music is opened or not or is closed or not without any problem</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Requirements</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">3.2.8</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Priority</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Low</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Estimated Time Needed</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">3 Minutes</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Dependency</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">GUI.OPT.BTN should be passed</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Setup</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">None</span></p>
+</td>
+</tr>
+<tr>
+<td rowspan="3">
+<p><strong>Procedure</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">[A01] Open the game</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">[A02] Select &ldquo;music on/off&rdquo; button</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [V01] Observe that the music is opened or closed by players</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Cleanup</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Return the game menu</span></p>
+</td>
+</tr>
+</tbody>
+</table>
+
+## 7.9 GUI.SND.BTN
+<table border="2">
+<tbody>
+<tr>
+<td>
+<p><strong>TC_ID</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">GUI.SND.BTN</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Purpose</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">It is to check whether the music is opened or not or is closed or not without any problem</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Requirements</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">3.2.9</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Priority</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Low</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Estimated Time Needed</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">3 Minutes</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Dependency</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">GUI.OPT.BTN should be passed</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Setup</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">None</span></p>
+</td>
+</tr>
+<tr>
+<td rowspan="3">
+<p><strong>Procedure</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">[A01] Open the game</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">[A02] Select &ldquo;sound on/off&rdquo; button</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [V01] Observe that the sound is opened or closed by players</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Cleanup</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Return the game menu</span></p>
+</td>
+</tr>
+</tbody>
+</table>
+
+## 7.10 GUI.CLR.BTN
+
+<table border="2">
+<tbody>
+<tr>
+<td>
+<p><strong>TC_ID</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">GUI.CLR.BTN</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Purpose</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">It is to check whether the car color is changed by player or not without any problem</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Requirements</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">3.2.10</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Priority</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">High</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Estimated Time Needed</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">3 Minutes</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Dependency</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">None</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Setup</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">None</span></p>
+</td>
+</tr>
+<tr>
+<td rowspan="5">
+<p><strong>Procedure</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">[A01] Open the game</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">[A02] Select &ldquo;Customize&rdquo; button</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">[A03] Select &ldquo;Change Color&rdquo; button</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [A04] Select the color</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [V01] Observe that the car color is changed by player</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Cleanup</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Return the game men</span></p>
+</td>
+</tr>
+</tbody>
+</table>
+
+## 7.11 GUI.CGN.BTN
+<table border="2">
+<tbody>
+<tr>
+<td>
+<p><strong>TC_ID</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">GUI.CGN.BTN</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Purpose</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">It is to check whether the car part is changed by player or not without any problem</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Requirements</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">3.2.11</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Priority</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">High</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Estimated Time Needed</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">3 Minutes</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Dependency</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">None</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Setup</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">None</span></p>
+</td>
+</tr>
+<tr>
+<td rowspan="5">
+<p><strong>Procedure</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">[A01] Open the game</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">[A02] Select &ldquo;Customize&rdquo; button</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">[A03] Select &ldquo;Change Part&rdquo; button</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [A04] Select the part</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [V01] Observe that the part is changed by player</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Cleanup</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Return the game men</span></p>
+</td>
+</tr>
+</tbody>
+</table>
+
+
+## 7.12 GUI.NCK.BTN
+
+
+<table border="2">
+<tbody>
+<tr>
+<td>
+<p><strong>TC_ID</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">GUI.NCK.BTN</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Purpose</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">It is to check whether nickname of the player is changed or not without any problem</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Requirements</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">3.2.12</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Priority</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">High</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Estimated Time Needed</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">3 Minutes</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Dependency</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">None</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Setup</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">None</span></p>
+</td>
+</tr>
+<tr>
+<td rowspan="5">
+<p><strong>Procedure</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">[A01] Open the game</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">[A02] Open &ldquo;Play Single Player&rdquo; button</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">[A03] Tap &ldquo;set nickname&rdquo; button</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [A04] Create a new nickname</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><span style="font-weight: 400;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [V01] Observe that the nickname of the player is changed</span></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Cleanup</strong></p>
+</td>
+<td>
+<p><span style="font-weight: 400;">Return the game menu</span></p>
+</td>
+</tr>
+</tbody>
+</table>
 
 
 
