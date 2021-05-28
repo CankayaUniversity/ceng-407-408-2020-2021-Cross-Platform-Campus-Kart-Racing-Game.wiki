@@ -72,6 +72,7 @@ In this game mode, the player fights against real players. He can set up a room 
 * " → " key for right direction.
 
 * " Space " key for brake.
+* " P " key for change camera position.
 
 ### FOR MOBILE
 <p align="center">
