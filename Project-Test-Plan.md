@@ -1499,7 +1499,7 @@ Players can set their nickname.
 <p><strong>Purpose</strong></p>
 </td>
 <td>
-<p><span style="font-weight: 400;">It is to check whether the music is opened or not or is closed or not without any problem</span></p>
+<p><span style="font-weight: 400;">It is to check whether the sound is opened or not or is closed or not without any problem</span></p>
 </td>
 </tr>
 <tr>
