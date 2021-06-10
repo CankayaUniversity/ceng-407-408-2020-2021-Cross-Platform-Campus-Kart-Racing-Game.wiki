@@ -20,6 +20,7 @@
 * [Installation Guide and User Manual](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Cross-Platform-Campus-Kart-Racing-Game/wiki/Installation-Guide-and-User-Manual)
 * [Project Test Result](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Cross-Platform-Campus-Kart-Racing-Game/wiki/Project-Test-Result)
 * [408 - Project Report](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Cross-Platform-Campus-Kart-Racing-Game/blob/main/408_Documents/CKRG_408_Project%20Report.pdf)
+* [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Cross-Platform-Campus-Kart-Racing-Game/raw/main/408_Documents/CKRG_Project_Poster.pptx)
 
 
 
