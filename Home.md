@@ -22,6 +22,7 @@
 * [408 - Project Report](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Cross-Platform-Campus-Kart-Racing-Game/blob/main/408_Documents/CKRG_408_Project%20Report.pdf)
 * [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Cross-Platform-Campus-Kart-Racing-Game/raw/main/408_Documents/CKRG_Project_Poster.pptx)
 * [Demo Video](https://www.youtube.com/watch?v=tKb-Q1Z6RT8&ab_channel=CKRGCENG408)
+* [CENG408_Presentation](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Cross-Platform-Campus-Kart-Racing-Game/raw/main/408_Documents/CENG408_Presentation.pptx)
 
 
 
